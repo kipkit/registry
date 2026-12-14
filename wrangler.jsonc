@@ -1,0 +1,13 @@
+// apps.kipkit.dev: a static Kipkit registry served as Workers static assets (no Worker code).
+// Deploy with `pnpm run deploy` after `wrangler login`.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kipkit-registry",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none",
+  },
+  "routes": [{ "pattern": "apps.kipkit.dev", "custom_domain": true }],
+}
