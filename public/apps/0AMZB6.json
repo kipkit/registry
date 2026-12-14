@@ -1,0 +1,31 @@
+{
+  "protocol": 1,
+  "code": "0AMZB6",
+  "manifest": {
+    "manifestVersion": 1,
+    "id": "dev.kipkit.meds",
+    "name": "Pill Reminders",
+    "version": "1.0.0",
+    "author": {
+      "name": "Kipkit"
+    },
+    "icon": "icon.png",
+    "minHostApi": 1,
+    "permissions": [
+      "notifications"
+    ],
+    "description": "Dose reminders that ring even when the app is closed, with a log of what you took."
+  },
+  "size": 80114,
+  "sha256": "e9c978f4567a8f7fe0514c8e1e1c2f26465bad2a212e21f5c7686de90a613ec6",
+  "packageUrl": "packages/dev.kipkit.meds/1.0.0.kip",
+  "iconUrl": "apps/0AMZB6/icon.png",
+  "signature": {
+    "v": 1,
+    "alg": "ed25519",
+    "publicKey": "q70djmzQ-G_EiLsxLv-Vn7nyW-49v2Guok4-ti6UaDQ",
+    "digest": "371bcf791aab25681bbca4f6ac7a12e84182548e1307616795d134b174371325",
+    "sig": "AFsubz_NIxWG3C2CMT3a3_aM_1Urz9kmnw-Yp58avcffgsP0mM_b-VDwpFpzek-Bey259WmUB061g44e-3EXDA"
+  },
+  "publishedAt": "2026-12-14T23:42:40.689Z"
+}

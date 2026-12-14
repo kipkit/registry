@@ -1,0 +1,29 @@
+{
+  "protocol": 1,
+  "code": "3AHTTV",
+  "manifest": {
+    "manifestVersion": 1,
+    "id": "dev.kipkit.split",
+    "name": "Shared Expenses",
+    "version": "1.0.0",
+    "author": {
+      "name": "Kipkit"
+    },
+    "icon": "icon.png",
+    "minHostApi": 1,
+    "permissions": [],
+    "description": "Split trips, flats and dinners: who paid, who owes whom, and the fewest payments to settle up."
+  },
+  "size": 84800,
+  "sha256": "93593c073d1b769cdd87a7a28103d616a13184462239a72eb8dde92642c3337a",
+  "packageUrl": "packages/dev.kipkit.split/1.0.0.kip",
+  "iconUrl": "apps/3AHTTV/icon.png",
+  "signature": {
+    "v": 1,
+    "alg": "ed25519",
+    "publicKey": "q70djmzQ-G_EiLsxLv-Vn7nyW-49v2Guok4-ti6UaDQ",
+    "digest": "7973d791bc8283e4739fd75e98654c84f5130cc94c306ad2fd9785e3e91efa60",
+    "sig": "_OMzSu6Q6sAcAKaJT6rvWw1w4rViohYHgM3cjchW2DOoV4t7AB-PRgjx4vYckCtg-sItZPw8xLwTFiPMLQHfDQ"
+  },
+  "publishedAt": "2026-12-14T23:42:41.214Z"
+}

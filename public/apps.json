@@ -1,1 +1,45 @@
-{ "protocol": 1, "apps": [] }
+{
+  "protocol": 1,
+  "apps": [
+    {
+      "code": "9ED6ZA",
+      "id": "dev.kipkit.focus",
+      "name": "Focus Timer",
+      "version": "1.0.0",
+      "description": "Focus rounds with breaks, a notification when a round ends (even when closed) and a history.",
+      "iconUrl": "apps/9ED6ZA/icon.png"
+    },
+    {
+      "code": "089MMK",
+      "id": "dev.kipkit.habits",
+      "name": "Habit Streaks",
+      "version": "1.0.0",
+      "description": "Daily habits with streaks, a 30-day score and optional reminders.",
+      "iconUrl": "apps/089MMK/icon.png"
+    },
+    {
+      "code": "0AMZB6",
+      "id": "dev.kipkit.meds",
+      "name": "Pill Reminders",
+      "version": "1.0.0",
+      "description": "Dose reminders that ring even when the app is closed, with a log of what you took.",
+      "iconUrl": "apps/0AMZB6/icon.png"
+    },
+    {
+      "code": "YXEWFW",
+      "id": "dev.kipkit.rain",
+      "name": "Rain Alert",
+      "version": "1.0.0",
+      "description": "Rain heads-up: checks the forecast in the background and notifies you before it rains.",
+      "iconUrl": "apps/YXEWFW/icon.png"
+    },
+    {
+      "code": "3AHTTV",
+      "id": "dev.kipkit.split",
+      "name": "Shared Expenses",
+      "version": "1.0.0",
+      "description": "Split trips, flats and dinners: who paid, who owes whom, and the fewest payments to settle up.",
+      "iconUrl": "apps/3AHTTV/icon.png"
+    }
+  ]
+}

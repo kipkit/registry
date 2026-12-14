@@ -1,0 +1,31 @@
+{
+  "protocol": 1,
+  "code": "089MMK",
+  "manifest": {
+    "manifestVersion": 1,
+    "id": "dev.kipkit.habits",
+    "name": "Habit Streaks",
+    "version": "1.0.0",
+    "author": {
+      "name": "Kipkit"
+    },
+    "icon": "icon.png",
+    "minHostApi": 1,
+    "permissions": [
+      "notifications"
+    ],
+    "description": "Daily habits with streaks, a 30-day score and optional reminders."
+  },
+  "size": 101805,
+  "sha256": "cc7231b33b8778d2aa9d6d2e5118cc55014812b8ceb238252d6d3beaa5abbabf",
+  "packageUrl": "packages/dev.kipkit.habits/1.0.0.kip",
+  "iconUrl": "apps/089MMK/icon.png",
+  "signature": {
+    "v": 1,
+    "alg": "ed25519",
+    "publicKey": "q70djmzQ-G_EiLsxLv-Vn7nyW-49v2Guok4-ti6UaDQ",
+    "digest": "e6022a57eb01495013c94d4f020b695647b9a671357b6f19175717c355a43b88",
+    "sig": "vfMjtpvCsFEc8BXisV_TM8urNBuI9N7zNTtMqVvxLngMqPVW0WcmfPrXn1dhwGN0nfQ6-DD8wkpG4i0IzPXiBQ"
+  },
+  "publishedAt": "2026-12-14T23:42:40.181Z"
+}

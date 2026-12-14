@@ -1,0 +1,46 @@
+{
+  "protocol": 1,
+  "code": "YXEWFW",
+  "manifest": {
+    "manifestVersion": 1,
+    "id": "dev.kipkit.rain",
+    "name": "Rain Alert",
+    "version": "1.0.0",
+    "author": {
+      "name": "Kipkit"
+    },
+    "icon": "icon.png",
+    "minHostApi": 1,
+    "permissions": [
+      "background",
+      "notifications"
+    ],
+    "description": "Rain heads-up: checks the forecast in the background and notifies you before it rains.",
+    "network": {
+      "connect": [
+        "api.open-meteo.com",
+        "geocoding-api.open-meteo.com"
+      ]
+    },
+    "tasks": [
+      {
+        "id": "check-rain",
+        "script": "tasks/rain.js",
+        "every": "30m",
+        "requiresNetwork": true
+      }
+    ]
+  },
+  "size": 99908,
+  "sha256": "305bf98b063fa07e76c51f06f64d090c004f71fa11ee2279427e7d80f5872bf5",
+  "packageUrl": "packages/dev.kipkit.rain/1.0.0.kip",
+  "iconUrl": "apps/YXEWFW/icon.png",
+  "signature": {
+    "v": 1,
+    "alg": "ed25519",
+    "publicKey": "q70djmzQ-G_EiLsxLv-Vn7nyW-49v2Guok4-ti6UaDQ",
+    "digest": "90d8916c4b48cf91fcd7b4bc8fb72b04a602168f26eeed0e806991ffa49c33d5",
+    "sig": "NU4jYGfEWOUUt82zPZy3k8wtB3I1kPe9kIPNeMUI2pFKJluxQxQixrgaeXr-Ls5HCcnMUW4ani6DMWSz2xz5BQ"
+  },
+  "publishedAt": "2026-12-14T23:42:42.264Z"
+}

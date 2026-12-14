@@ -1,0 +1,31 @@
+{
+  "protocol": 1,
+  "code": "9ED6ZA",
+  "manifest": {
+    "manifestVersion": 1,
+    "id": "dev.kipkit.focus",
+    "name": "Focus Timer",
+    "version": "1.0.0",
+    "author": {
+      "name": "Kipkit"
+    },
+    "icon": "icon.png",
+    "minHostApi": 1,
+    "permissions": [
+      "notifications"
+    ],
+    "description": "Focus rounds with breaks, a notification when a round ends (even when closed) and a history."
+  },
+  "size": 100721,
+  "sha256": "751499ae6cb17d195832bef4aca03d5fb587e44c573b62f5720f6d89489d2d88",
+  "packageUrl": "packages/dev.kipkit.focus/1.0.0.kip",
+  "iconUrl": "apps/9ED6ZA/icon.png",
+  "signature": {
+    "v": 1,
+    "alg": "ed25519",
+    "publicKey": "q70djmzQ-G_EiLsxLv-Vn7nyW-49v2Guok4-ti6UaDQ",
+    "digest": "27de822909e9a2df6e7dbf86b6ae9ccfcbdc9c90d223a691c14b84a7f74876cf",
+    "sig": "H60KGlz8NBvjHjegg94mVDLLJB90UqV0eSX9vIDoymYhJFw2nEgVjmKEDDYJ_CQltK_uz-jpQgFh0h7cf_zbAw"
+  },
+  "publishedAt": "2026-12-14T23:42:41.736Z"
+}
