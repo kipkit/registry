@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "dev.kipkit.launcher",
+      "sha256_cert_fingerprints": [
+        "BF:6D:C2:27:A4:97:AD:D3:78:32:3B:27:A2:01:8C:DA:29:42:F8:70:F5:D9:09:F8:A8:FB:A4:8C:66:F0:28:BF"
+      ]
+    }
+  }
+]
