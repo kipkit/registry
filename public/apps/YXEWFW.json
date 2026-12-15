@@ -5,7 +5,7 @@
     "manifestVersion": 1,
     "id": "dev.kipkit.rain",
     "name": "Rain Alert",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": {
       "name": "Kipkit"
     },
@@ -15,7 +15,7 @@
       "background",
       "notifications"
     ],
-    "description": "Rain heads-up: checks the forecast in the background and notifies you before it rains.",
+    "description": "Rain heads-up: checks tomorrow's forecast in the background and notifies you the evening before when rain is likely.",
     "network": {
       "connect": [
         "api.open-meteo.com",
@@ -31,16 +31,16 @@
       }
     ]
   },
-  "size": 99908,
-  "sha256": "305bf98b063fa07e76c51f06f64d090c004f71fa11ee2279427e7d80f5872bf5",
-  "packageUrl": "packages/dev.kipkit.rain/1.0.0.kip",
+  "size": 100143,
+  "sha256": "67c58dc2ca5a0a4a1f5ae397c3e63f31f687e1f11b0404f7f79f816ce727eafb",
+  "packageUrl": "packages/dev.kipkit.rain/1.1.0.kip",
   "iconUrl": "apps/YXEWFW/icon.png",
   "signature": {
     "v": 1,
     "alg": "ed25519",
     "publicKey": "q70djmzQ-G_EiLsxLv-Vn7nyW-49v2Guok4-ti6UaDQ",
-    "digest": "90d8916c4b48cf91fcd7b4bc8fb72b04a602168f26eeed0e806991ffa49c33d5",
-    "sig": "NU4jYGfEWOUUt82zPZy3k8wtB3I1kPe9kIPNeMUI2pFKJluxQxQixrgaeXr-Ls5HCcnMUW4ani6DMWSz2xz5BQ"
+    "digest": "bf25068b4d355251090b94af8799f1b175c93718a173557d7699a3bf075e0d2e",
+    "sig": "xgOjLIl49iFwrsOTNx0U9RZsU5aNVcv_lhSgbY2aXaBN0c2nKf6hetgSrh0SK0K8DTfQOZG6U8x4gSnEMGfQCQ"
   },
-  "publishedAt": "2026-12-14T23:42:42.264Z"
+  "publishedAt": "2026-12-15T01:28:52.461Z"
 }
