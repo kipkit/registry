@@ -1,0 +1,30 @@
+name: Check packages
+
+# Re-validates every package in public/ the way a publisher would: container, schema, signature,
+# the undeclared-host check, and that each apps/<CODE>.json matches its package.
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: registry
+      - uses: actions/checkout@v4
+        with:
+          repository: kipkit/kipkit
+          path: kipkit
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: kipkit/.nvmrc
+      - run: corepack enable pnpm
+      - run: pnpm install --frozen-lockfile
+        working-directory: kipkit
+      - run: pnpm kipkit registry check "$GITHUB_WORKSPACE/registry/public"
+        working-directory: kipkit
